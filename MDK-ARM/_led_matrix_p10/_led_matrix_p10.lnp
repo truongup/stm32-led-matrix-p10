@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"_led_matrix_p10\startup_stm32f103xb.o"
+"_led_matrix_p10\main.o"
+"_led_matrix_p10\stm32f1xx_it.o"
+"_led_matrix_p10\stm32f1xx_hal_msp.o"
+"_led_matrix_p10\stm32f1xx_hal_gpio_ex.o"
+"_led_matrix_p10\stm32f1xx_hal_i2c.o"
+"_led_matrix_p10\stm32f1xx_hal.o"
+"_led_matrix_p10\stm32f1xx_hal_rcc.o"
+"_led_matrix_p10\stm32f1xx_hal_rcc_ex.o"
+"_led_matrix_p10\stm32f1xx_hal_gpio.o"
+"_led_matrix_p10\stm32f1xx_hal_dma.o"
+"_led_matrix_p10\stm32f1xx_hal_cortex.o"
+"_led_matrix_p10\stm32f1xx_hal_pwr.o"
+"_led_matrix_p10\stm32f1xx_hal_flash.o"
+"_led_matrix_p10\stm32f1xx_hal_flash_ex.o"
+"_led_matrix_p10\stm32f1xx_hal_exti.o"
+"_led_matrix_p10\stm32f1xx_hal_tim.o"
+"_led_matrix_p10\stm32f1xx_hal_tim_ex.o"
+"_led_matrix_p10\system_stm32f1xx.o"
+"_led_matrix_p10\_p10_full.o"
+"_led_matrix_p10\rtc.o"
+--strict --scatter "_led_matrix_p10\_led_matrix_p10.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "_led_matrix_p10.map" -o _led_matrix_p10\_led_matrix_p10.axf
